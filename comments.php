@@ -5,7 +5,7 @@
     </h4>
   <?php endif; ?>
 
-  <?php comment_form(); ?>
+  <?php comment_form() ?>
 
   <ol class="comments-list">
     <?php wp_list_comments([

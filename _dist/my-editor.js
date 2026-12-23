@@ -1,1 +1,1 @@
-(()=>{var r={268:()=>{}},t={};function o(e){var s=t[e];if(void 0!==s)return s.exports;var n=t[e]={exports:{}};return r[e](n,n.exports,o),n.exports}(()=>{"use strict";o(268);const{wp:r}=window;r.domReady((()=>{}))})()})();
+(()=>{var r={268(){}},e={};function t(n){var o=e[n];if(o!==void 0)return o.exports;var s=e[n]={exports:{}};return r[n](s,s.exports,t),s.exports}(()=>{"use strict";t(268);let{wp:r}=window;r.domReady(()=>{})})()})();
